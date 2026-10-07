@@ -16,3 +16,18 @@ nano accessions.txt
 #Ctrl+Shift+V или правая кнопка мыши, #Ctrl+X — выйти, #y — сохранить
 for acc in $(cat accessions.txt); do fasterq-dump -A --threads 2 --progress "$acc"; done
 ```
+
+07.10.2026
+Освоение навыков по работе с языком программирования R, прочитали таблицу в R с помощью команды
+пояснить sheet, startRow !!!!!!!!!!!!
+Пояснить unqiue !!!!!!
+Пояснить все hist !!!!!!!!!
+```
+library(openxlsx)
+test_table <- read.xlsx("Jakob-etal_2021.xlsx", sheet = "Enzyme activity G. lacustris", startRow = 3)
+unique(test_table$`Incubation.temperature.(°C)`)
+
+hist(test_table$`COX.activity.(U.mg.(FW)-1)`)
+hist(test_table$`CS.activity.(U.mg.(FW)-1)`)
+hist(test_table$`GDH.activity.(U.mg.(FW)-1)`)
+```
