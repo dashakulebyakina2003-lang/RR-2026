@@ -17,11 +17,10 @@
 
 <img width="606" height="545" alt="Снимок экрана (208)" src="https://github.com/user-attachments/assets/e5fbfd9a-1e95-458b-aafe-84cea90fdaf9" />
 
-Чтобы скачать данные используем следующую команду: 
+Чтобы скачать данные, используем следующую команду: 
 ```
 nano accessions.txt
 ```
-
 ```
 SRR8205943
 SRR8205944
@@ -31,13 +30,12 @@ SRR8206019
 SRR8206020
 SRR8206021
 ```
+Далее вводим ещё одну команду и нажимаем Enter:
 ```
-#Ctrl+C
-nano accessions.txt
-#Ctrl+Shift+V или правая кнопка мыши, #Ctrl+X — выйти, #y — сохранить
 for acc in $(cat accessions.txt); do fasterq-dump -A --threads 2 --progress "$acc"; done
 ```
-
+На этом этапе оставляем данные загружаться, переходим в программу **RStudio**
+```
 07.10.2026
 Освоение навыков по работе с языком программирования R, прочитали таблицу в R с помощью команды
 пояснить sheet, startRow !!!!!!!!!!!!
